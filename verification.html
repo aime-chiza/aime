@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Officiel Certifié</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', serif;
+            background: #f0f0f0;
+            padding: 20px;
+            line-height: 1.4;
+        }
+
+        .document-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border: 1px solid #ccc;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .header h2 {
+            font-size: 18px;
+            color: #333;
+            font-weight: normal;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .warning-box strong {
+            color: #856404;
+        }
+
+        .info-section {
+            margin: 25px 0;
+        }
+
+        .info-item {
+            margin: 15px 0;
+            padding: 10px;
+            border-left: 4px solid #007bff;
+            background: #f8f9fa;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #0056b3;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+
+        .info-value {
+            font-size: 18px;
+            color: #333;
+        }
+
+        .verification-section {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            border: 2px dashed #28a745;
+            border-radius: 10px;
+            background: #f8fff8;
+        }
+
+        .qr-code {
+            margin: 20px auto;
+            padding: 15px;
+            background: white;
+            display: inline-block;
+            border: 1px solid #ddd;
+        }
+
+        .qr-placeholder {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(45deg, #0056b3, #28a745);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .percentage-display {
+            font-size: 48px;
+            font-weight: bold;
+            color: #28a745;
+            margin: 20px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .official-stamp {
+            text-align: right;
+            margin-top: 30px;
+            font-style: italic;
+            color: #666;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .document-container {
+                box-shadow: none;
+                border: none;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="document-container">
+        <!-- En-tête du document -->
+        <div class="header">
+            <h1>RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</h1>
+            <h2>DOCUMENT OFFICIEL DE CERTIFICATION</h2>
+            <h3>MINISTÈRE DE L'ENSEIGNEMENT PRIMAIRE, SECONDAIRE ET TECHNIQUE</h3>
+        </div>
+
+        <!-- Avertissement de sécurité -->
+        <div class="warning-box">
+            <strong>ATTENTION :</strong> Les informations suivantes doivent obligatoirement figurer sur le Document. 
+            Si l'une des informations ci-dessous ne se retrouve pas sur le document, alors le document est un FAUX.
+        </div>
+
+        <!-- Section des informations -->
+        <div class="info-section">
+            <div class="info-item">
+                <div class="info-label">Matricule</div>
+                <div class="info-value">61008904010096</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-label">Nom</div>
+                <div class="info-value">AMANI CHIZA AIME</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-label">Date de naissance</div>
+                <div class="info-value">09/07/2006</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-label">Etablissement</div>
+                <div class="info-value">INSTITUT KYESHERO</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-label">Option</div>
+                <div class="info-value">CONSTRUCTION</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-label">Pourcentage</div>
+                <div class="percentage-display">76%</div>
+            </div>
+        </div>
+
+        <!-- Section de vérification QR Code -->
+        <div class="verification-section">
+            <h3>VÉRIFICATION DU DOCUMENT</h3>
+            <p>Scannez ce code QR pour vérifier l'authenticité du document</p>
+            
+            <div class="qr-code">
+                <div class="qr-placeholder">
+                    CODE QR<br>À SCANNER
+                </div>
+            </div>
+            
+            <p><strong>Document Certifié et Authentique</strong></p>
+        </div>
+
+        <!-- Pied de page -->
+        <div class="official-stamp">
+            Document certifié conforme aux archives officielles<br>
+            Date de certification: 25 Décembre 2024
+        </div>
+
+        <div class="footer">
+            Ce document est protégé par les lois de la République Démocratique du Congo.<br>
+            Toute falsification est passible de poursuites judiciaires.
+        </div>
+    </div>
+</body>
+</html>
